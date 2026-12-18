@@ -25,7 +25,7 @@ import matplotlib.pyplot as plt
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "out"            # where chapter scripts write their *_results.json
 FIG = ROOT / "figures"; FIG.mkdir(exist_ok=True)
-DATA = Path("/home/claude/data/nslkdd/KDDTrain+.txt")  # adjust to your NSL-KDD path
+DATA = ROOT / "data" / "nslkdd" / "KDDTrain+.txt"  # override if your NSL-KDD is stored elsewhere
 plt.rcParams.update({"font.family": "serif", "font.size": 10, "axes.spines.top": False,
                      "axes.spines.right": False, "figure.dpi": 150})
 GRAYS = ["0.15", "0.4", "0.6", "0.75"]

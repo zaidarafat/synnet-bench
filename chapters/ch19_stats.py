@@ -18,7 +18,7 @@ from sklearn.ensemble import HistGradientBoostingClassifier
 from imblearn.over_sampling import SMOTENC
 
 warnings.filterwarnings("ignore")
-DATA = Path("/home/claude/data/nslkdd/KDDTrain+.txt")
+DATA = Path(__file__).resolve().parents[1] / "data" / "nslkdd" / "KDDTrain+.txt"
 OUT = Path("out"); OUT.mkdir(exist_ok=True)
 NSEED = 20
 CLASSES = ["normal", "DoS", "Probe", "R2L", "U2R"]

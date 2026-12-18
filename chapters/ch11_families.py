@@ -19,7 +19,7 @@ from sklearn.neighbors import NearestNeighbors
 from sklearn.preprocessing import QuantileTransformer
 
 warnings.filterwarnings("ignore")
-CH07 = Path("/home/claude/ch07/ch07_tabular.py")
+CH07 = Path(__file__).resolve().parent / "ch07_tabular.py"
 _mode = sys.argv[1] if len(sys.argv) > 1 else "all"
 _argv = list(sys.argv)
 sys.argv = ["ch07_tabular.py", "worker", "99", "100"]

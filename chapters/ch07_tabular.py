@@ -26,7 +26,7 @@ from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.metrics import f1_score, recall_score
 
 warnings.filterwarnings("ignore")
-DATA = Path("/home/claude/data/nslkdd")
+DATA = Path(__file__).resolve().parents[1] / "data" / "nslkdd"
 CTABGAN_PLUS = Path("/home/claude/team-tud/ctab-gan-plus")
 OUT = Path("out"); OUT.mkdir(exist_ok=True)
 RUNS = OUT / "runs"; RUNS.mkdir(exist_ok=True)

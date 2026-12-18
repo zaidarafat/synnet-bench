@@ -8,7 +8,7 @@
 from pathlib import Path
 import json
 import pandas as pd
-DATA = Path("/home/claude/data/nslkdd")
+DATA = Path(__file__).resolve().parents[1] / "data" / "nslkdd"
 CATEGORY = {"normal": "normal",
     "back": "DoS", "land": "DoS", "neptune": "DoS", "pod": "DoS", "smurf": "DoS", "teardrop": "DoS",
     "ipsweep": "Probe", "nmap": "Probe", "portsweep": "Probe", "satan": "Probe",

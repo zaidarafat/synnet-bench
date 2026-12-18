@@ -20,7 +20,7 @@ from sklearn.metrics import f1_score, recall_score
 from imblearn.over_sampling import SMOTENC
 
 warnings.filterwarnings("ignore")
-DATA = Path("/home/claude/ch08/cicids/sample.csv")   # stratified sample of days 02-22 and 02-23
+DATA = Path(__file__).resolve().parents[1] / "data" / "cicids" / "sample.csv"   # stratified sample of days 02-22 and 02-23
 OUT = Path("out"); OUT.mkdir(exist_ok=True)
 SEEDS = [0, 1, 2, 3, 4]
 TARGET = 2000           # records per minority class after augmentation

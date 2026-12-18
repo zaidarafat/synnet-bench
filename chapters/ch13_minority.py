@@ -22,7 +22,7 @@ from sklearn.metrics import f1_score, recall_score, precision_score, average_pre
 from sklearn.neighbors import NearestNeighbors
 
 warnings.filterwarnings("ignore")
-DATA = Path("/home/claude/data/nslkdd/KDDTrain+.txt")
+DATA = Path(__file__).resolve().parents[1] / "data" / "nslkdd" / "KDDTrain+.txt"
 OUT = Path("out"); OUT.mkdir(exist_ok=True)
 RUNS = OUT / "runs"; RUNS.mkdir(exist_ok=True)
 SEEDS = [0, 1, 2, 3, 4]

@@ -26,7 +26,7 @@ from sklearn.preprocessing import QuantileTransformer
 from sklearn.ensemble import HistGradientBoostingClassifier
 
 warnings.filterwarnings("ignore")
-DATA = Path("/home/claude/data/nslkdd/KDDTrain+.txt")
+DATA = Path(__file__).resolve().parents[1] / "data" / "nslkdd" / "KDDTrain+.txt"
 OUT = Path("out"); OUT.mkdir(exist_ok=True)
 RUNS = OUT / "runs"; RUNS.mkdir(exist_ok=True)
 SEEDS = list(range(10))

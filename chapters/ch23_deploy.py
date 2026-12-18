@@ -21,11 +21,11 @@ from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.metrics import f1_score, recall_score, roc_auc_score
 
 warnings.filterwarnings("ignore")
-CH13 = Path("/home/claude/ch13/ch13_minority.py")
+CH13 = Path(__file__).resolve().parent / "ch13_minority.py"
 _src = CH13.read_text(); sys.argv = ["ch13_minority.py"]
 exec(_src[:_src.rindex('if MODE in ("all", "worker")')])   # make_split, smote_r2l, cwgan_r2l, clf, CAT, X_all, CLASSES
 OUT = Path("out"); OUT.mkdir(exist_ok=True)
-DATA = Path("/home/claude/data/nslkdd")
+DATA = Path(__file__).resolve().parents[1] / "data" / "nslkdd"
 SEEDS = [0, 1, 2, 3, 4]
 RESULTS = {}
 

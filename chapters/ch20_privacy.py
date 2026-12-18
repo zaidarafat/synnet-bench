@@ -20,7 +20,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.metrics import roc_auc_score
 
 warnings.filterwarnings("ignore")
-CH07 = Path("/home/claude/ch07/ch07_tabular.py")
+CH07 = Path(__file__).resolve().parent / "ch07_tabular.py"
 sys.argv = ["ch07_tabular.py", "worker", "99", "100"]
 _src = CH07.read_text()
 exec(_src[:_src.rindex('if MODE in ("all", "worker")')])   # REAL, TEST, DISCRETE, CONTINUOUS, SMALL_INT, fit_sample_copula...

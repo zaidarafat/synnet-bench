@@ -22,7 +22,7 @@ from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.metrics import roc_auc_score
 
 warnings.filterwarnings("ignore")
-CH13 = Path("/home/claude/ch13/ch13_minority.py")
+CH13 = Path(__file__).resolve().parent / "ch13_minority.py"
 _src = CH13.read_text()
 sys.argv = ["ch13_minority.py"]                       # MODE defaults to "all"; we only want the defs
 exec(_src[:_src.rindex('if MODE in ("all", "worker")')])   # make_split, smote_r2l, cwgan_r2l, clf, CAT, X_all, CLASSES

@@ -28,7 +28,7 @@ from sklearn.neighbors import NearestNeighbors
 from sklearn.metrics import recall_score, balanced_accuracy_score, roc_auc_score
 
 warnings.filterwarnings("ignore")
-DATA = Path("/home/claude/data/nslkdd/KDDTrain+.txt")
+DATA = Path(__file__).resolve().parents[1] / "data" / "nslkdd" / "KDDTrain+.txt"
 OUT = Path("out"); OUT.mkdir(exist_ok=True)
 RESULTS = {}
 CATEGORY = {"normal": "normal",

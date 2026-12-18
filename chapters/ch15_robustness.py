@@ -24,7 +24,7 @@ import torch.nn as nn
 from sklearn.model_selection import train_test_split
 
 warnings.filterwarnings("ignore")
-DATA = Path("/home/claude/data/nslkdd/KDDTrain+.txt")
+DATA = Path(__file__).resolve().parents[1] / "data" / "nslkdd" / "KDDTrain+.txt"
 OUT = Path("out"); OUT.mkdir(exist_ok=True)
 SEEDS = [0, 1, 2, 3, 4]
 torch.set_num_threads(2)

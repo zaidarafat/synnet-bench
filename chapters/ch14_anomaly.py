@@ -20,7 +20,7 @@ from sklearn.ensemble import IsolationForest
 from sklearn.metrics import roc_auc_score, average_precision_score
 
 warnings.filterwarnings("ignore")
-DATA = Path("/home/claude/data/nslkdd")
+DATA = Path(__file__).resolve().parents[1] / "data" / "nslkdd"
 OUT = Path("out"); OUT.mkdir(exist_ok=True)
 RUNS = OUT / "runs"; RUNS.mkdir(exist_ok=True)
 SEEDS = [0, 1, 2, 3, 4]
